@@ -965,6 +965,7 @@ export const getDataRows = (type?: 'compact' | 'default' | 'poster'): DataRow[] 
                                             })}
                                         >
                                             {data.name}
+                                            {data.version ? ` • ${data.version}` : ''}
                                         </Link>
                                     );
                                 case LibraryItem.ALBUM_ARTIST:
